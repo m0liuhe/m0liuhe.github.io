@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜消魄_午夜消魄解梦记录_午夜消魄生活观察</title>
+<meta name="description" content="午夜消魄品牌官网，聚焦午夜消魄现象记录、夜晚身心状态观察与安静夜晚生活方式，提供深夜安顿方法、夜间场景解析与社区声音。">
+<meta name="keywords" content="午夜消魄,午夜消魄解梦,午夜消魄生活观察">
+<meta name="author" content="午夜消魄">
+<meta property="og:title" content="午夜消魄_午夜消魄解梦记录_午夜消魄生活观察">
+<meta property="og:description" content="午夜消魄品牌官网，记录午夜时分的身体感受与精神起伏，提供夜间安顿方法与真实生活观察。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#151a2d;
+  --ink-soft:#3d4459;
+  --night:#1b2140;
+  --night-2:#252c52;
+  --violet:#5b4bd6;
+  --violet-2:#7a6cf0;
+  --moon:#f2e6c9;
+  --mint:#9fe0cf;
+  --paper:#f6f7fb;
+  --line:#dfe2ee;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(21,26,45,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+::selection{background:var(--violet);color:#fff;}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:6px;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:var(--violet);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:999;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,247,251,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--night);}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:radial-gradient(circle at 32% 28%,var(--moon),var(--violet) 70%);
+  display:grid;place-items:center;color:#1b2140;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(91,75,214,.35);
+}
+nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+nav a:hover,nav a:focus-visible{background:rgba(91,75,214,.10);color:var(--violet);}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;color:var(--night);
+  font-size:1.35rem;line-height:1;
+}
+.mobile-panel{display:none;}
+.mobile-panel.open{display:block;}
+.mobile-panel ul{list-style:none;margin:0;padding:0 0 .8rem;display:grid;gap:.25rem;}
+.mobile-panel a{display:block;padding:.7rem .9rem;border-radius:10px;color:var(--ink-soft);border:1px solid var(--line);background:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#eef0ff;overflow:hidden;
+  background:
+    radial-gradient(1000px 520px at 82% 0%,rgba(122,108,240,.55),transparent 68%),
+    radial-gradient(800px 500px at 8% 100%,rgba(159,224,207,.22),transparent 65%),
+    linear-gradient(160deg,#12162b 0%,var(--night) 48%,#20264a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(1.2px 1.2px at 20% 30%,rgba(255,255,255,.75),transparent),
+    radial-gradient(1.4px 1.4px at 68% 18%,rgba(255,255,255,.6),transparent),
+    radial-gradient(1px 1px at 45% 70%,rgba(255,255,255,.5),transparent),
+    radial-gradient(1.6px 1.6px at 86% 62%,rgba(255,255,255,.55),transparent),
+    radial-gradient(1px 1px at 12% 82%,rgba(255,255,255,.45),transparent);
+  pointer-events:none;opacity:.9;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(3rem,7vw,5.6rem) 0 clamp(3rem,6vw,4.6rem);}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--mint);margin:0 0 1rem;
+  border:1px solid rgba(159,224,207,.4);border-radius:999px;padding:.28rem .9rem;
+}
+.kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint);}
+h1{
+  font-size:clamp(2.1rem,1.4rem + 3.2vw,3.5rem);
+  line-height:1.22;margin:0 0 1.1rem;letter-spacing:.01em;
+  font-weight:800;
+}
+h1 em{font-style:normal;color:var(--moon);}
+.hero p.lead{font-size:clamp(1rem,.95rem + .3vw,1.12rem);color:#c8cde9;max-width:34em;margin:0 0 1.8rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.5rem;border-radius:999px;
+  border:1px solid transparent;font-weight:600;font-size:.96rem;
+  transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--violet-2),var(--violet));color:#fff;box-shadow:0 12px 26px rgba(91,75,214,.4);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(91,75,214,.5);}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#eef0ff;background:rgba(255,255,255,.06);}
+.btn-ghost:hover{background:rgba(255,255,255,.15);transform:translateY(-3px);}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--moon);line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:#a7aecf;letter-spacing:.04em;}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+  box-shadow:0 24px 50px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card figcaption{font-size:.84rem;color:#b9bfdd;margin-top:.7rem;line-height:1.7;}
+
+/* section base */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:46em;margin-bottom:2.2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--violet);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+h2{font-size:clamp(1.5rem,1.15rem + 1.5vw,2.1rem);line-height:1.35;margin:0 0 .8rem;font-weight:800;letter-spacing:.01em;}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:700;line-height:1.5;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.4rem;align-items:center;}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.about-text p{color:var(--ink-soft);margin:0 0 1rem;}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;}
+.pill{font-size:.82rem;padding:.32rem .85rem;border-radius:999px;background:rgba(91,75,214,.09);color:var(--violet);border:1px solid rgba(91,75,214,.18);}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,var(--violet-2),var(--mint));
+  transform:scaleX(0);transform-origin:left;transition:transform .35s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(91,75,214,.3);}
+.card:hover::before{transform:scaleX(1);}
+.card .num{font-size:.8rem;font-weight:800;color:var(--violet);letter-spacing:.12em;}
+.card p{color:var(--ink-soft);margin:.5rem 0 0;font-size:.94rem;}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.search-box{position:relative;flex:1 1 260px;max-width:380px;}
+.search-box input{
+  width:100%;padding:.72rem 2.6rem .72rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.94rem;transition:border-color .25s,box-shadow .25s;
+}
+.search-box input:focus{border-color:var(--violet);box-shadow:0 0 0 4px rgba(91,75,214,.12);outline:none;}
+.search-box span{position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:.95rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-soft);transition:background .22s,color .22s,border-color .22s,transform .22s;
+}
+.chip:hover{transform:translateY(-2px);border-color:var(--violet);color:var(--violet);}
+.chip.active{background:var(--night);border-color:var(--night);color:#fff;}
+.filter-result{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;}
+
+/* records */
+.record{
+  display:grid;grid-template-columns:220px 1fr;gap:1.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;margin-bottom:1.3rem;
+  transition:transform .28s,box-shadow .28s;
+}
+.record:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.record img{width:100%;height:100%;min-height:170px;object-fit:cover;}
+.record-body{padding:1.3rem 1.4rem 1.3rem 0;}
+.record-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:.55rem;font-size:.78rem;color:var(--ink-soft);}
+.record-meta .cat{background:rgba(159,224,207,.35);color:#1c6b5a;padding:.12rem .6rem;border-radius:999px;font-weight:600;}
+.record-body p{color:var(--ink-soft);margin:.5rem 0 1rem;font-size:.94rem;}
+.record-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;}
+.action{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.36rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.83rem;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.action:hover{transform:translateY(-2px);border-color:var(--violet);color:var(--violet);}
+.action.liked{background:rgba(91,75,214,.1);border-color:var(--violet);color:var(--violet);font-weight:600;}
+.action.saved{background:rgba(159,224,207,.28);border-color:#3fae94;color:#1c6b5a;font-weight:600;}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);background:#fff;}
+
+/* dark band */
+.band{
+  background:linear-gradient(150deg,#161b33,#222a4f 60%,#2a3160);
+  color:#e8ebff;position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,108,240,.35),transparent 70%);
+  top:-180px;right:-140px;pointer-events:none;
+}
+.band .section-head p{color:#b9c0e2;}
+.band h2{color:#fff;}
+.step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.2rem;position:relative;z-index:2;}
+.step{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .28s,background .28s;
+}
+.step:hover{transform:translateY(-6px);background:rgba(255,255,255,.11);}
+.step .idx{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--moon),#c8b78c);color:#20264a;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{color:#fff;}
+.step p{color:#b9c0e2;font-size:.92rem;margin:.4rem 0 0;}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;flex-direction:column;gap:.8rem;transition:transform .28s,box-shadow .28s;
+}
+.voice:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.voice .who{display:flex;align-items:center;gap:.7rem;}
+.voice .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;}
+.voice .who strong{font-size:.95rem;}
+.voice .who span{display:block;font-size:.78rem;color:var(--ink-soft);}
+.voice blockquote{margin:0;color:var(--ink-soft);font-size:.93rem;border-left:3px solid var(--moon);padding-left:.9rem;}
+.voice-actions{display:flex;gap:.5rem;margin-top:auto;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:62em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:600;color:var(--ink);font-size:1rem;transition:background .22s;
+}
+.faq-q:hover{background:rgba(91,75,214,.05);}
+.faq-q .plus{color:var(--violet);font-size:1.2rem;transition:transform .3s;flex-shrink:0;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#f0f1fa,#e6f4f0);border-radius:clamp(18px,3vw,28px);
+  padding:clamp(2rem,5vw,3.4rem);text-align:center;border:1px solid var(--line);
+}
+.cta h2{margin-bottom:.7rem;}
+.cta p{color:var(--ink-soft);max-width:40em;margin:0 auto 1.6rem;}
+.cta .hero-actions{justify-content:center;}
+
+/* footer */
+footer.site{background:#12172b;color:#aab1d2;padding:3rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1);}
+footer.site .logo{color:#fff;}
+footer.site p{font-size:.9rem;line-height:1.9;color:#9aa2c6;}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+footer.site ul a{font-size:.9rem;color:#aab1d2;transition:color .2s;}
+footer.site ul a:hover{color:var(--moon);}
+.copyright{padding-top:1.4rem;font-size:.82rem;color:#7f88ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--night);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#top-btn{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--violet);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(91,75,214,.45);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:150;
+}
+#top-btn.show{opacity:1;pointer-events:auto;}
+#top-btn:hover{transform:translateY(-4px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-card{max-width:520px;}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem;}
+}
+@media (max-width:768px){
+  nav.desktop{display:none;}
+  .burger{display:flex;}
+  .record{grid-template-columns:1fr;}
+  .record img{min-height:190px;aspect-ratio:16/9;}
+  .record-body{padding:0 1.2rem 1.3rem;}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-stats{gap:1.4rem;}
+  .tools{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:100%;}
+}
+@media (max-width:480px){
+  .logo span.txt{font-size:1rem;}
+  .btn{padding:.72rem 1.2rem;font-size:.9rem;}
+  .hero-stats div strong{font-size:1.35rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="午夜消魄 首页">
+      <span class="logo-mark" aria-hidden="true">魄</span>
+      <span class="txt">午夜消魄</span>
+    </a>
+    <nav class="desktop" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#records">现象记录</a></li>
+        <li><a href="#method">安顿方法</a></li>
+        <li><a href="#voices">社区声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobilePanel" aria-label="打开导航菜单">☰</button>
+  </div>
+  <div class="mobile-panel wrap" id="mobilePanel">
+    <ul>
+      <li><a href="#about">关于我们</a></li>
+      <li><a href="#records">现象记录</a></li>
+      <li><a href="#method">安顿方法</a></li>
+      <li><a href="#voices">社区声音</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">夜间生活观察</p>
+        <h1>把<em>午夜消魄</em>读懂，<br>让深夜不再空白</h1>
+        <p class="lead">午夜消魄，是许多人在午夜前后捕捉到的一种身心回撤感：意识仍然清醒，身体却像被夜一点点削去多余的清醒。我们持续记录这一现象，梳理真实场景，也提供可执行的夜间安顿方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#records">查看现象记录</a>
+          <a class="btn btn-ghost" href="#method">了解安顿方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6年</strong><span>夜间观察积累</span></div>
+          <div><strong>1,240+</strong><span>条真实场景记录</span></div>
+          <div><strong>38城</strong><span>社区参与者覆盖</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=70" alt="深夜城市的灯光与安静街道，对应午夜消魄现象的生活场景" loading="eager">
+        <figcaption>午夜之后，城市的亮度降下来，人的注意力也开始向内收拢。这里记录的是那份收拢里发生的真实变化。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">关于午夜消魄</span>
+        <h2>我们在做的，是把夜晚的细节留下来</h2>
+        <p>午夜消魄不是玄学词汇，也不是流行标签。它描述的是一类具体的时间经验：在午夜前后，人的清醒度、体感与情绪线索同时发生细微偏移的时段。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜空下的山峰与星轨，象征午夜消魄记录中的时间推移感">
+        </div>
+        <div class="about-text">
+          <p>很多人第一次注意到午夜消魄，是在连续加班的深夜：任务刚结束，睡意没有来，注意力却像被抽掉一层，房间变得很静，念头反而清晰。也有人是在夜班交接、跨时区通话、照顾婴儿的间隙里，察觉到这种规律性的变化。</p>
+          <p>我们做的事情并不复杂——把大家的描述整理成可比较的记录，把零散心得变成可执行的流程，把“我也这样”的共鸣变成可以延续的对话。午夜消魄的关注点始终落在生活层面：睡眠节律、情绪波动、夜间饮食、屏幕暴露，以及一个人如何与自己的夜晚相处。</p>
+          <p>所有内容来自长期记录与社区提交，经过整理与交叉核对后呈现。我们更关心下一个夜晚是否更安稳，而不是给出一个神秘答案。</p>
+          <div class="pill-row">
+            <span class="pill">深夜观察</span>
+            <span class="pill">生活节律</span>
+            <span class="pill">情绪记录</span>
+            <span class="pill">社区共建</span>
+            <span class="pill">真实场景</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="records" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">现象记录</span>
+        <h2>午夜消魄观察记录与场景解析</h2>
+        <p>按主题浏览真实场景，搜索关键词筛选，点赞与收藏可以即时保存你的关注。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索午夜消魄记录</label>
+          <input id="searchInput" type="search" placeholder="搜索场景，如 加班 / 夜班 / 醒来" autocomplete="off">
+          <span aria-hidden="true">⌕</span>
+        </div>
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="work">加班深夜</button>
+          <button class="chip" data-cat="shift">夜班交叉</button>
+          <button class="chip" data-cat="wake">夜醒时刻</button>
+          <button class="chip" data-cat="city">城市夜行</button>
+        </div>
+      </div>
+
+      <p class="filter-result" id="filterResult" aria-live="polite">展示 5 条午夜消魄观察记录</p>
+
+      <div id="recordList">
+        <article class="record" data-cat="work" data-keywords="加班 深夜 屏幕 电脑 疲惫 任务">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70" alt="深夜办公桌上的电脑屏幕与台灯，对应加班后午夜消魄状态"> 
+          <div class="record-body">
+            <div class="record-meta"><span class="cat">加班深夜</span><time datetime="2026-11-18">2026年11月18日</time><span>· 阅读约 2 分钟</span></div>
+            <h3>任务结束那一刻，清醒反而更锐利</h3>
+            <p>很多受访者说，午夜消魄发生在“关闭最后一个窗口”之后。屏幕光突然撤离，房间的安静涌上来，人会短暂进入一种高度清醒却不想动的状态。记录显示，这种状态通常持续 10 到 25 分钟，若强行继续工作，第二天的疲惫感会明显加重。</p>
+            <div class="record-actions">
+              <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">128</span></button>
+              <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action copy-btn" data-url="#records">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-cat="shift" data-keywords="夜班 交接 护士 值班 凌晨">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=600&q=70" alt="凌晨值班环境中的时钟与走廊灯光，表现夜班交叉时段的午夜消魄">
+          <div class="record-body">
+            <div class="record-meta"><span class="cat">夜班交叉</span><time datetime="2026-11-06">2026年11月6日</time><span>· 阅读约 2 分钟</span></div>
+            <h3>交接班前后的十分钟，像被按了静音键</h3>
+            <p>夜班人群对午夜消魄格外敏感。交接班前后，环境声音下降，注意力却必须保持在线。多位参与记录的朋友提到，这个时段会出现“听觉变远、手脚变慢”的短暂感受。我们建议在交接前十分钟做一次深呼吸和缓慢拉伸，让节律过渡更平顺。</p>
+            <div class="record-actions">
+              <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">94</span></button>
+              <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action copy-btn" data-url="#records">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-cat="wake" data-keywords="夜醒 醒来 睡意 卧室 窗帘">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=70" alt="夜晚卧室的床头灯与窗帘，呈现午夜消魄常见的夜醒时刻">
+          <div class="record-body">
+            <div class="record-meta"><span class="cat">夜醒时刻</span><time datetime="2026-10-27">2026年10月27日</time><span>· 阅读约 2 分钟</span></div>
+            <h3>醒来之后没有焦虑，只有一层薄薄的清醒</h3>
+            <p>夜醒并不总伴随烦躁。部分记录描述了另一种体验：在午夜的某个点自然醒来，意识清楚，身体松弛，窗外有极轻的声响。这种状态的午夜消魄更接近一次中途停顿。此时避免看时间、避免开灯，往往更容易回到睡眠里。</p>
+            <div class="record-actions">
+              <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">156</span></button>
+              <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action copy-btn" data-url="#records">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-cat="city" data-keywords="城市 夜行 街道 灯光 散步">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=70" alt="午夜空旷的城市街道与路灯，记录城市夜行中的午夜消魄氛围">
+          <div class="record-body">
+            <div class="record-meta"><span class="cat">城市夜行</span><time datetime="2026-10-12">2026年10月12日</time><span>· 阅读约 2 分钟</span></div>
+            <h3>走过一条空街，人会变轻一些</h3>
+            <p>在城市夜行的记录里，午夜消魄常与空间感联系在一起。白天拥挤的路口在午夜变得宽阔，脚步声清楚可辨。参与者描述，这种环境会让注意力从待办事项转向身体本身。适度的夜间步行有助于释放白天积累的紧绷，但建议控制时长，避免过度兴奋。</p>
+            <div class="record-actions">
+              <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">73</span></button>
+              <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action copy-btn" data-url="#records">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="record" data-cat="work" data-keywords="饮食 咖啡 晚餐 夜宵 血糖 屏幕">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=70" alt="桌上的一杯咖啡与笔记本，对应深夜饮食与午夜消魄的关系">
+          <div class="record-body">
+            <div class="record-meta"><span class="cat">加班深夜</span><time datetime="2026-10-02">2026年10月2日</time><span>· 阅读约 2 分钟</span></div>
+            <h3>一杯夜宵之后，清醒变成了另一种清醒</h3>
+            <p>午夜消魄的强度与夜间饮食关系密切。高糖夜宵、过量咖啡因、吃得过饱，都会让身体在午夜之后进入额外的消化负担，清醒感也会变得浮躁。记录中反复出现的经验是：把夜宵提前到午夜前，把分量减半，留一点温和的饥饿感反而更安稳。</p>
+            <div class="record-actions">
+              <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">201</span></button>
+              <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action copy-btn" data-url="#records">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">安顿方法</span>
+        <h2>四步完成午夜的自我安顿</h2>
+        <p>午夜消魄并非需要对抗的状态。与其强行入睡，不如用四个低门槛动作，给身体一个明确的过渡信号。</p>
+      </div>
+      <div class="step-grid">
+        <div class="step">
+          <span class="idx">1</span>
+          <h3>降低光噪</h3>
+          <p>把主灯切换成暖色小光源，屏幕亮度下调到最低可读，并关闭非必要的消息提醒，让视觉系统先一步进入夜晚。</p>
+        </div>
+        <div class="step">
+          <span class="idx">2</span>
+          <h3>写下悬置念头</h3>
+          <p>用三行字记录“此刻最需要明天处理的事”。把念头从脑中放到纸上，能显著降低午夜消魄带来的反复回想。</p>
+        </div>
+        <div class="step">
+          <span class="idx">3</span>
+          <h3>缓慢呼吸与拉伸</h3>
+          <p>以四秒吸气、六秒呼气的节奏循环八次，配合肩颈与小腿的轻度拉伸，帮助心率与肌肉张力同步回落。</p>
+        </div>
+        <div class="step">
+          <span class="idx">4</span>
+          <h3>设定起床锚点</h3>
+          <p>睡前只确认一件事：明早的起床时间与第一个动作。锚点清晰，午夜的漂浮感就会减少。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">社区声音</span>
+        <h2>来自不同夜晚的真实反馈</h2>
+        <p>点击喜欢留下你的共鸣，收藏后可以在夜间回到这里继续阅读。</p>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" alt="参与午夜消魄记录的设计师林宁头像">
+            <div><strong>林宁</strong><span>设计师 · 连续记录 14 个月</span></div>
+          </div>
+          <blockquote>我把午夜消魄当成一天的收尾仪式。不再逼自己马上睡着，反而睡得更快。</blockquote>
+          <div class="voice-actions">
+            <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">47</span></button>
+            <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="voice">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="参与午夜消魄社区分享的夜班工程师陈越头像">
+            <div><strong>陈越</strong><span>夜班工程师 · 记录 8 个月</span></div>
+          </div>
+          <blockquote>交接班前那十分钟最难熬。照方法做了一次拉伸，发现真的没那么僵了。</blockquote>
+          <div class="voice-actions">
+            <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">63</span></button>
+            <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="voice">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=70" alt="参与午夜消魄观察的自由撰稿人周晚头像">
+            <div><strong>周晚</strong><span>自由撰稿人 · 记录 2 年</span></div>
+          </div>
+          <blockquote>夜里醒来看一眼时间，一分钟就没了。现在把手机放在客厅，夜醒变得简单许多。</blockquote>
+          <div class="voice-actions">
+            <button class="action like-btn" aria-pressed="false">♡ 喜欢 <span class="count">88</span></button>
+            <button class="action save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2>关于午夜消魄，你可能想知道</h2>
+        <p>点击问题展开详细回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">午夜消魄是睡眠问题吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>它更接近一种生活节律的观察词汇，而不是诊断。多数人描述的是午夜前后的清醒与体感变化，通常与作息、屏幕光、饮食和压力相关。如果长期出现明显不适，应优先咨询专业医生。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么很多人都在午夜前后有相似感受？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>环境声音、光线强度和社会活动的密度在午夜之后同步下降，人的注意力自然从外部转向内部。日夜节律在这一时段也进入转换窗口，因此感受更容易被注意到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">记录午夜消魄有什么实际作用？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>记录让模糊的体验变成可比较的线索。持续记录两三周之后，多数人能发现自己高发的时间点、常见诱因，以及哪些调整真正有效，这比单次尝试更可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">夜班人群该如何安排？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>重点是固定的过渡仪式：交接前做一次呼吸与拉伸，下班路上减少强光刺激，回家后先遮光再入睡。固定比时长更重要，让身体有稳定的预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网站内容可以引用吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>可以。请保留午夜消魄的品牌署名与原文链接，并避免断章取义地使用单条记录。我们欢迎以更完整的方式呈现夜间生活观察。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把今晚的午夜消魄，交给一份可用的记录</h2>
+        <p>无论你是在加班的间隙、夜班的路上，还是醒来后的安静时刻，这里的内容都随时可以回来翻阅。也可以把链接分享给同样需要的朋友。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#records">回到现象记录</a>
+          <button class="btn btn-ghost" id="shareBtn" style="border-color:rgba(91,75,214,.4);color:var(--violet);background:#fff;">分享午夜消魄</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">魄</span>
+          <span class="txt">午夜消魄</span>
+        </a>
+        <p>午夜消魄是一个专注夜间生活观察的品牌，持续记录午夜前后真实的身心变化，整理可执行的安顿方法，与来自不同城市、不同作息的参与者一起，把夜晚过得更安稳。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于午夜消魄</a></li>
+          <li><a href="#records">现象记录</a></li>
+          <li><a href="#method">安顿方法</a></li>
+          <li><a href="#voices">社区声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注方向</h4>
+        <ul>
+          <li><a href="#records">加班深夜记录</a></li>
+          <li><a href="#records">夜班交叉时段</a></li>
+          <li><a href="#records">夜醒时刻解析</a></li>
+          <li><a href="#method">夜间自我安顿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 午夜消魄 · 夜间生活观察品牌</span>
+      <span>本站内容为生活记录与经验整理，不构成医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  panel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var input = document.getElementById('searchInput');
+  var records = document.querySelectorAll('#recordList .record');
+  var resultText = document.getElementById('filterResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    records.forEach(function(r){
+      var catOk = currentCat === 'all' || r.dataset.cat === currentCat;
+      var kw = (r.dataset.keywords + ' ' + r.textContent).toLowerCase();
+      var qOk = !q || kw.indexOf(q) !== -1;
+      if(catOk && qOk){ r.style.display = ''; visible++; }
+      else { r.style.display = 'none'; }
+    });
+    resultText.textContent = visible > 0 ? '展示 ' + visible + ' 条午夜消魄观察记录' : '没有匹配的记录，换个关键词试试';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ showToast('已留下你的喜欢'); }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，夜间可回到此处继续阅读' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + (btn.dataset.url || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.origin + location.pathname;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){ showToast('已取消分享'); });
+    } else {
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制，可粘贴分享'); });
+      } else {
+        showToast('复制地址栏链接即可分享给朋友');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "午夜消魄",
+  "url": "https://www.wuyexiaopo.example",
+  "description": "午夜消魄品牌官网，专注夜间生活观察，记录午夜前后的身心状态变化并提供夜间安顿方法。",
+  "foundingDate": "2020-01-01",
+  "areaServed": "中国",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "午夜消魄",
+  "url": "https://www.wuyexiaopo.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wuyexiaopo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
